@@ -66,4 +66,4 @@ if __name__ == "__main__":
     print("Você segue, mas não te seguem de volta:", nao_seguem_de_volta)
 
 
-    
+
